@@ -42,7 +42,7 @@
 ## 📫 Let’s Connect
 - 💼 GitHub: https://github.com/ShivamGupta789
 - 📧 Email: shivamgupta190406@gmail.com
-- Portfolio: codeandverse.vercel.app
+- Portfolio: [codeandverse.vercel.app](url)
 
 ---
 
